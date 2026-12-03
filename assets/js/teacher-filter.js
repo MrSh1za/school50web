@@ -18,7 +18,8 @@
     const groupField = panel.querySelector('[data-filter-field="group"]');
     const resetButton = panel.querySelector('[data-filter-reset]');
     const status = panel.querySelector('[role="status"]');
-    const total = root.querySelectorAll('tr[data-name]').length;
+    const countPeople = (rows) => new Set(Array.from(rows, (row) => row.dataset.name)).size;
+    const total = countPeople(root.querySelectorAll('tr[data-name]'));
 
     let statusMessage = '';
     let pauseTimer = 0;
@@ -32,7 +33,7 @@
       const text = normalize(textField.value);
       const group = groupField.value;
       const isActive = Boolean(text || group);
-      let shown = 0;
+      const shownRows = [];
 
       sections.forEach((section) => {
         const isInGroup = !group || section.dataset.teamGroup === group;
@@ -40,14 +41,18 @@
         section.querySelectorAll('tr[data-name]').forEach((row) => {
           const matches = isInGroup && (!text || normalize(row.dataset.name).includes(text));
           row.hidden = !matches;
-          if (matches) visible += 1;
+          if (matches) {
+            visible += 1;
+            shownRows.push(row);
+          }
         });
         section.hidden = visible === 0;
-        shown += visible;
       });
 
+      const shown = countPeople(shownRows);
+
       resetButton.hidden = !isActive;
-      statusMessage = isActive ? `Знайдено: ${shown} з ${total}` : `Усього в таблицях: ${total}`;
+      statusMessage = isActive ? `Знайдено: ${shown} з ${total}` : `Усього педагогів у таблицях: ${total}`;
     }
 
     function updateNow() {

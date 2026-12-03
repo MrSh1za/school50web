@@ -11,6 +11,12 @@ ErrorDocument 404 /404.html
   RewriteBase /
 
   RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
+  RewriteRule ^tools(/|$) - [R=404,L]
+
+  RewriteRule ^index\.php/?$ / [R=301,L]
+  RewriteRule ^index\.php/(.+)$ /$1 [R=301,L]
+  RewriteRule ^images/docs/Nakaz-157\.pdf$ /docs/2025/2025-09-16_nakaz-157-atestatsiia.pdf [R=301,L]
+  RewriteRule ^images/inclusive/inclusive([1-7])\.jpg$ /assets/images/inclusive-$1-720.jpg [R=301,L]
 
   RewriteRule ^about/covid-19/?$ /pidtrymka#arkhiv [R=301,NE,L]
 

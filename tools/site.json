@@ -1,0 +1,227 @@
+{
+  "sections": {
+    "about.html": "about",
+    "navchannia.html": "navchannia",
+    "vstup.html": "vstup",
+    "zhyttia-shkoly.html": "zhyttia",
+    "pidtrymka.html": "pidtrymka",
+    "prozorist-ta-inform-vidkrytist.html": "prozorist"
+  },
+  "order": [
+    "index.html",
+    "about.html",
+    "about/management.html",
+    "about/pupils-government.html",
+    "navchannia.html",
+    "about/rozklad-zaniat-ta-rezhym-roboty.html",
+    "about/evaluation-criteria.html",
+    "inclusive-education.html",
+    "library.html",
+    "vstup.html",
+    "vstup/1-klas.html",
+    "service-area.html",
+    "zhyttia-shkoly.html",
+    "novyny.html",
+    "novyny/2026/konkurs-na-posadu-dyrektora.html",
+    "novyny/2024/nabir-do-1-klasu-2025-2026.html",
+    "about/hurtky-ta-sektsii.html",
+    "batkam/kharchuvannia-uchniv.html",
+    "vykhovna-robota.html",
+    "vykhovna-robota/my-vamy-pyshaiemosia.html",
+    "vykhovna-robota/nashi-proekty.html",
+    "vykhovna-robota/natsionalno-patriotychne-vykhovannia.html",
+    "about/uchast-u-proektakh-hromadskoho-biudzhetu-mikroproektakh.html",
+    "about/creative-workshop.html",
+    "about/creative-workshop/maister-klasy-ta-pedahohichni-maisterni-pid-chas-osinnikh-kanikul-2021-2022-nr.html",
+    "pidtrymka.html",
+    "psy-service.html",
+    "psy-service/proforiientatsiina-robota.html",
+    "psy-service/plany-roboty.html",
+    "psy-service/zapobihannia-ta-protydiia-bulinhu.html",
+    "batkam/tsikave-dlia-batkiv.html",
+    "vykhovna-robota/instruktsii-z-okhorony-pratsi.html",
+    "prozorist-ta-inform-vidkrytist.html",
+    "prozorist-ta-inform-vidkrytist/finansovo-hospodarska-diialnist.html",
+    "prozorist-ta-inform-vidkrytist/documents.html",
+    "prozorist-ta-inform-vidkrytist/team.html",
+    "prozorist-ta-inform-vidkrytist/zvit-dyrektora-shkoly.html",
+    "prozorist-ta-inform-vidkrytist/certification.html",
+    "prozorist-ta-inform-vidkrytist/vakansii.html",
+    "prozorist-ta-inform-vidkrytist/pupils-rights.html",
+    "prozorist-ta-inform-vidkrytist/materialno-tekhnichne-zabezpechennia.html",
+    "prozorist-ta-inform-vidkrytist/rezultaty-monitorynhu-iakosti-osvity.html",
+    "prozorist-ta-inform-vidkrytist/rezultaty-anketuvannia-uchasnykiv-osvitnoho-protsesu.html",
+    "prozorist-ta-inform-vidkrytist/struktura-upravlinnia.html",
+    "prozorist-ta-inform-vidkrytist/number-of-people.html",
+    "prozorist-ta-inform-vidkrytist/osvitni-posluhy.html",
+    "kontakty.html",
+    "uchniam.html",
+    "batkam.html",
+    "vchyteliam.html",
+    "a-ia.html",
+    "dostupnist.html",
+    "konfidentsiinist.html"
+  ],
+  "search": {
+    "index.html": {
+      "synonyms": "школа 50 · СЗШ 50 · Львів · Комаринця",
+      "title": "Головна сторінка"
+    },
+    "about.html": {
+      "synonyms": "інформація про заклад · мова навчання · українська мова · польська мова · англійська мова"
+    },
+    "about/management.html": {
+      "synonyms": "директор · заступник · керівництво · завуч · директор · заступник директора · Білан · Шейко · Пастернак · Шилич · НВР"
+    },
+    "about/pupils-government.html": {
+      "synonyms": "ВУС · президент школи · рада учнів · самоврядування · тім"
+    },
+    "navchannia.html": {
+      "synonyms": "освітня програма · навчальний план · уроки · оцінювання · Розклад і режим роботи · Критерії оцінювання · Інклюзивна освіта · Бібліотека · Гуртки та секції · Моніторинг якості освіти · Освітня програма і річний план"
+    },
+    "about/rozklad-zaniat-ta-rezhym-roboty.html": {
+      "synonyms": "дзвоник · перерва · коли уроки · початок уроків · дзвінки · Розклад занять та режим роботи · розклад уроків · розклад дзвінків · дзвінки · режим роботи · їдальня · уроки"
+    },
+    "about/evaluation-criteria.html": {
+      "synonyms": "оцінки · бали · як оцінюють · оцінювання · Критерії оцінювання навчальних досягнень здобувачів освіти · оцінювання · критерії · бали · НУШ · оцінки · МОН 813 · 1222"
+    },
+    "inclusive-education.html": {
+      "synonyms": "особливі освітні потреби · ООП · асистент · ресурсна кімната · логопед · інклюзія · ООП · особливі освітні потреби · асистент вчителя · логопед · сенсорна кімната · ресурсна кімната"
+    },
+    "library.html": {
+      "synonyms": "бібліотека · підручники · вибір підручників · книги"
+    },
+    "vstup.html": {
+      "synonyms": "вступ · зарахування · прийом · перший клас · переведення"
+    },
+    "vstup/1-klas.html": {
+      "synonyms": "перший клас · першокласник · записати дитину · зарахування · прийом · заява · перший клас · 1 клас · першокласники · заява · зарахування · набір · документи для вступу"
+    },
+    "service-area.html": {
+      "synonyms": "мікрорайон · закріплена територія · вулиці · за адресою · вулиці · мікрорайон · адреси · прописка · місце проживання"
+    },
+    "zhyttia-shkoly.html": {
+      "synonyms": "події · новини · заходи · свята"
+    },
+    "novyny.html": {
+      "synonyms": "Новини та оголошення · новини · оголошення · анонси · події"
+    },
+    "novyny/2026/konkurs-na-posadu-dyrektora.html": {
+      "synonyms": "конкурс · директор · вакансія директора · конкурсний відбір"
+    },
+    "novyny/2024/nabir-do-1-klasu-2025-2026.html": {
+      "synonyms": "набір · перший клас · 1 клас · прийом документів"
+    },
+    "about/hurtky-ta-sektsii.html": {
+      "synonyms": "секції · спорт · позашкільне · танці · після уроків · гуртки · секції · робототехніка · карате · чирлідинг · танці · малювання · позашкілля"
+    },
+    "batkam/kharchuvannia-uchniv.html": {
+      "synonyms": "їдальня · їжа · обід · сніданок · меню · буфет · годування · Харчування учнів · харчування · їдальня · меню · обіди · сніданки · харчування в школі"
+    },
+    "vykhovna-robota.html": {
+      "synonyms": "календар подій · виховання · заходи · класні керівники · профорієнтація"
+    },
+    "vykhovna-robota/my-vamy-pyshaiemosia.html": {
+      "synonyms": "Ми вами пишаємося · досягнення · перемоги · олімпіади · спорт · нагороди · Квести і тести"
+    },
+    "vykhovna-robota/nashi-proekty.html": {
+      "synonyms": "благодійність · ярмарок · ЗСУ · волонтерство · акції · каштани · кришечки"
+    },
+    "vykhovna-robota/natsionalno-patriotychne-vykhovannia.html": {
+      "synonyms": "патріотичне виховання · заходи · Україна · ЗСУ"
+    },
+    "about/uchast-u-proektakh-hromadskoho-biudzhetu-mikroproektakh.html": {
+      "synonyms": "Участь у проєктах громадського бюджету · громадський бюджет · мікропроєкти · Наука: дій · Привітна школа · лабораторія фізики"
+    },
+    "about/creative-workshop.html": {
+      "synonyms": "майстер-клас · методичні спільноти · педагогічна майстерня · обмін досвідом"
+    },
+    "about/creative-workshop/maister-klasy-ta-pedahohichni-maisterni-pid-chas-osinnikh-kanikul-2021-2022-nr.html": {
+      "synonyms": "майстер-клас · канікули · PISA · НУШ · інклюзія · інженерні навички"
+    },
+    "pidtrymka.html": {
+      "synonyms": "безпека · допомога · психолог · булінг · насильство · COVID-19"
+    },
+    "psy-service.html": {
+      "synonyms": "психолог · допомога · консультація · юрист · стрес · тривога · підтримка дитини · Психолого-педагогічна служба · психолог · юрист · консультація · психологічна допомога · правова допомога · гаряча лінія · телефон довіри · Стахович · Масюк"
+    },
+    "psy-service/proforiientatsiina-robota.html": {
+      "synonyms": "Профорієнтаційна робота · профорієнтація · професія · кар’єра · університет · вступ до вишу · ЛНУ"
+    },
+    "psy-service/plany-roboty.html": {
+      "synonyms": "Плани роботи · план роботи · тренінги · семінари · вигорання · командотворення · мобінг"
+    },
+    "psy-service/zapobihannia-ta-protydiia-bulinhu.html": {
+      "synonyms": "цькування · булінг · насильство · ображають · кривдять · скарга · повідомити · Запобігання та протидія булінгу · булінг · цькування · насильство · кібербулінг · як повідомити · порядок реагування · захист дітей"
+    },
+    "batkam/tsikave-dlia-batkiv.html": {
+      "synonyms": "поради батькам · безпека в інтернеті · кібербезпека · виховання · цікаве для батьків · батькам · поради · кібербезпека · інтернет · мотивація · вербування · батьківський контроль"
+    },
+    "vykhovna-robota/instruktsii-z-okhorony-pratsi.html": {
+      "synonyms": "техніка безпеки · правила безпеки · канікули · Інструкції з охорони праці · безпека · охорона праці · інструкції · канікули · правила поведінки · повітряна тривога · укриття"
+    },
+    "prozorist-ta-inform-vidkrytist.html": {
+      "synonyms": "Прозорість та інформаційна відкритість · стаття 30 · публічна інформація · відкритість · Закон про освіту · документи · Що оприлюднює школа (стаття 30) · Сторінки розділу · Установчі документи · Фінансова звітність · Річні звіти · Педагогічний колектив · Структура управління · Атестація · Вакансії · Кількість учнів · Правила поведінки · Матеріально-технічне забезпечення · Моніторинг якості освіти · Результати анкетування · Плата й додаткові послуги · Папка «Публічна інформація»"
+    },
+    "prozorist-ta-inform-vidkrytist/finansovo-hospodarska-diialnist.html": {
+      "synonyms": "кошторис · гроші · бюджет · витрати · закупівлі · благодійні внески · звіт про кошти · Фінансово-господарська діяльність · кошторис · баланс · фінансовий звіт · закупівлі · бюджет · благодійні внески · спонсорські кошти · форма 2м · форма 4-1м · форма 7м · Prozorro · 2026 рік 18 документів · 2025 рік 8 документів · 2024 рік 31 документ · 2023 рік 52 документи · 2022 рік 41 документ · 2021 рік 2 документи · 2016 рік 1 документ · 2015 рік 2 документи"
+    },
+    "prozorist-ta-inform-vidkrytist/documents.html": {
+      "synonyms": "статут · ліцензія · освітня програма · навчальний план · статут · ліцензія · освітня програма · річний план · положення · протокол педради · академічна доброчесність · дистанційне навчання · сімейне навчання"
+    },
+    "prozorist-ta-inform-vidkrytist/team.html": {
+      "synonyms": "вчителі · учителі · педагоги · класний керівник · вчителі · учителі · педагоги · кадровий склад · стаж · категорія · професійна спільнота"
+    },
+    "prozorist-ta-inform-vidkrytist/zvit-dyrektora-shkoly.html": {
+      "synonyms": "Річні звіти про діяльність закладу освіти · річний звіт · звіт директора · звіт про діяльність"
+    },
+    "prozorist-ta-inform-vidkrytist/certification.html": {
+      "synonyms": "Атестація педагогічних працівників · атестація · атестаційна комісія · підвищення кваліфікації · курси · самоосвіта · наказ 157"
+    },
+    "prozorist-ta-inform-vidkrytist/vakansii.html": {
+      "synonyms": "робота · працевлаштування · вакантна посада · вакансії · робота · вакантні посади · працевлаштування · конкурс"
+    },
+    "prozorist-ta-inform-vidkrytist/pupils-rights.html": {
+      "synonyms": "Правила поведінки здобувачів освіти · правила поведінки · права учнів · обов’язки учнів · дисципліна"
+    },
+    "prozorist-ta-inform-vidkrytist/materialno-tekhnichne-zabezpechennia.html": {
+      "synonyms": "матеріально-технічна база · обладнання · кабінети · приміщення"
+    },
+    "prozorist-ta-inform-vidkrytist/rezultaty-monitorynhu-iakosti-osvity.html": {
+      "synonyms": "моніторинг · якість освіти · успішність · Державна служба якості освіти · інституційний аудит"
+    },
+    "prozorist-ta-inform-vidkrytist/rezultaty-anketuvannia-uchasnykiv-osvitnoho-protsesu.html": {
+      "synonyms": "Результати анкетування учасників освітнього процесу · анкетування · опитування · батьки · учні · вчителі · якість освіти"
+    },
+    "prozorist-ta-inform-vidkrytist/struktura-upravlinnia.html": {
+      "synonyms": "Структура та органи управління закладу · структура · органи управління · рада школи · педагогічна рада · методична рада · батьківський комітет"
+    },
+    "prozorist-ta-inform-vidkrytist/number-of-people.html": {
+      "synonyms": "скільки учнів · кількість дітей · класи · Ліцензований обсяг та фактична кількість осіб, які навчаються · кількість учнів · ліцензований обсяг · мережа класів · наповнюваність · контингент"
+    },
+    "prozorist-ta-inform-vidkrytist/osvitni-posluhy.html": {
+      "synonyms": "Плата за навчання та додаткові послуги · плата за навчання · безоплатне навчання · платні послуги · додаткові послуги · вартість"
+    },
+    "kontakty.html": {
+      "synonyms": "телефон · адреса · пошта · email · приймальня · де знаходиться · як доїхати · телефон · адреса · пошта · email · як доїхати · карта · приймальня"
+    },
+    "uchniam.html": {
+      "synonyms": "учням · школярам · для учнів · Розклад і режим роботи · Гуртки та секції · Учнівське самоврядування · Психологічна служба · Протидія булінгу · Профорієнтація · Правила поведінки · Інструкції з безпеки · Бібліотека"
+    },
+    "batkam.html": {
+      "synonyms": "батькам · для батьків · батьківський комітет · Вступ до 1 класу · Розклад і режим роботи · Харчування · Критерії оцінювання · Поради для батьків · Психологічна служба · Гуртки та секції · Фінансова звітність · Контакти"
+    },
+    "vchyteliam.html": {
+      "synonyms": "вчителям · педагогам · для вчителів · Атестація · Педагогічний колектив · Критерії оцінювання · Установчі документи · Вакансії · Плани роботи психолога · Творча майстерня · Моніторинг якості освіти"
+    },
+    "a-ia.html": {
+      "synonyms": "карта сайту · покажчик · алфавіт · усі сторінки"
+    },
+    "dostupnist.html": {
+      "synonyms": "доступність · WCAG · інклюзивність сайту · для людей з інвалідністю · про сайт · шрифт e-Ukraine"
+    },
+    "konfidentsiinist.html": {
+      "synonyms": "конфіденційність · персональні дані · cookie · приватність"
+    }
+  }
+}

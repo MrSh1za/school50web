@@ -6,21 +6,6 @@
     else query.addListener(callback);
   }
 
-  function todayIso() {
-    const today = new Date();
-    const month = String(today.getMonth() + 1).padStart(2, '0');
-    const day = String(today.getDate()).padStart(2, '0');
-    return `${today.getFullYear()}-${month}-${day}`;
-  }
-
-  function readStorage(key) {
-    try {
-      return localStorage.getItem(key);
-    } catch (error) {
-      return null;
-    }
-  }
-
   function writeStorage(key, value) {
     try {
       localStorage.setItem(key, value);
@@ -124,12 +109,10 @@
   }
 
   function initAlertBar() {
-    const bar = document.querySelector('[data-alert]');
+    const root = document.documentElement;
+    const bar = document.querySelector('.alertbar');
     if (!bar) return;
-
-    const storageKey = `alert-hidden:${bar.dataset.alert}`;
-    const isExpired = bar.dataset.until && bar.dataset.until < todayIso();
-    if (isExpired || readStorage(storageKey) === '1') {
+    if (root.classList.contains('alert-off')) {
       bar.remove();
       return;
     }
@@ -139,7 +122,7 @@
 
     closeButton.hidden = false;
     closeButton.addEventListener('click', () => {
-      writeStorage(storageKey, '1');
+      writeStorage(`alert-hidden:${root.dataset.alert}`, '1');
       bar.remove();
       document.getElementById('zmist').focus();
     });
@@ -322,6 +305,7 @@
       function render() {
         const typed = field.value.trim();
         clearTimeout(statusTimer);
+        if (!form.contains(document.activeElement)) return;
         if (typed.length < 2 || !prepared) {
           close();
           status.textContent = '';
@@ -361,7 +345,10 @@
           event.preventDefault();
           links()[0].focus();
         }
-        if (event.key === 'Escape') close();
+        if (event.key === 'Escape' && !panel.hidden) {
+          event.preventDefault();
+          close();
+        }
       });
       panel.addEventListener('keydown', (event) => {
         const items = links();
@@ -376,6 +363,7 @@
           else field.focus();
         }
         if (event.key === 'Escape') {
+          event.preventDefault();
           close();
           field.focus();
         }

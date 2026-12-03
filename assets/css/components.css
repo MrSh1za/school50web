@@ -98,7 +98,7 @@
 
 .callout {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: auto minmax(0, 1fr);
   gap: var(--space-3);
   margin: var(--space-5) 0;
   padding: var(--space-4) var(--space-5);
@@ -113,8 +113,16 @@
   margin: 0 0 var(--space-1);
   font-weight: var(--fw-bold);
 }
+.callout__body {
+  overflow-wrap: anywhere;
+}
 .callout__body > :last-child {
   margin-bottom: 0;
+}
+.table a[href^='tel:'] {
+  display: inline-block;
+  min-height: 1.5rem;
+  padding-block: 0.125rem;
 }
 .callout--info {
   background: var(--surface-info);
@@ -725,7 +733,13 @@ html.js .filter[hidden] {
     display: block;
   }
   .table--stack thead {
-    display: none;
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .table--stack caption {
     display: block;

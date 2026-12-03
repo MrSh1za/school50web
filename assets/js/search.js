@@ -1,6 +1,5 @@
 (() => {
   const RESULT_FORMS = ['результат', 'результати', 'результатів'];
-  const MAX_RESULTS = 60;
   const TYPING_PAUSE = 400;
   const LATIN_TO_CYRILLIC = {
     q: 'й', w: 'ц', e: 'у', r: 'к', t: 'е', y: 'н', u: 'г', i: 'ш', o: 'щ', p: 'з', '[': 'х',
@@ -121,7 +120,7 @@
 
     return scored
       .sort((a, b) => b.score - a.score || a.entry.title.length - b.entry.title.length)
-      .slice(0, limit || MAX_RESULTS)
+      .slice(0, limit || scored.length)
       .map((item) => item.entry);
   }
 

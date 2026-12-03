@@ -1,5 +1,6 @@
 (() => {
   const DOCUMENT_FORMS = ['документ', 'документи', 'документів'];
+  const FROM_FORMS = ['документа', 'документів', 'документів'];
   const TYPING_PAUSE = 400;
 
   function plural(count, forms) {
@@ -32,6 +33,7 @@
     const resetButton = panel.querySelector('[data-filter-reset]');
     const status = panel.querySelector('[role="status"]');
     const totalText = `${rows.length} ${plural(rows.length, DOCUMENT_FORMS)}`;
+    const fromText = `${rows.length} ${plural(rows.length, FROM_FORMS)}`;
 
     groups.forEach((group) => {
       const counter = group.querySelector('.doc-group__count');
@@ -75,7 +77,7 @@
       });
 
       resetButton.hidden = !isActive;
-      statusMessage = isActive ? `Показано ${shown} з ${totalText}` : `Усього ${totalText}`;
+      statusMessage = isActive ? `Показано ${shown} з ${fromText}` : `Усього ${totalText}`;
     }
 
     function updateNow() {

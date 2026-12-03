@@ -39,6 +39,10 @@ a {
   font-size: var(--fs-print-note);
   word-break: break-all;
 }
+.hero,
+.hero * {
+  color: var(--print-ink) !important;
+}
 .card,
 .doc,
 .table tr {

@@ -394,7 +394,10 @@ button.mainnav__link[aria-expanded='true']::after {
 .iconbtn {
   border-color: transparent;
 }
-@media (max-width: 22.49rem) {
+.alert-off .alertbar {
+  display: none;
+}
+@media (max-width: 23.49rem) {
   .mainbar__inner {
     gap: var(--space-2);
   }
